@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Portfolio/static/css/main.f0e9dc4f.css",
-    "main.js": "/Portfolio/static/js/main.6dd7fca0.js",
+    "main.js": "/Portfolio/static/js/main.0bf74f7e.js",
     "static/js/453.ace21015.chunk.js": "/Portfolio/static/js/453.ace21015.chunk.js",
     "static/media/retrato-personal.png": "/Portfolio/static/media/retrato-personal.c1069b82348e04b91845.png",
     "static/media/finance_tracker_logo.png": "/Portfolio/static/media/finance_tracker_logo.ac254067715fa40f63e1.png",
     "static/media/retrato-perfil.jpeg": "/Portfolio/static/media/retrato-perfil.cf674068f79991b6dd6b.jpeg",
-    "static/media/cv.pdf": "/Portfolio/static/media/cv.08f8fa5da00dfcbe2997.pdf",
-    "static/media/cv-en.pdf": "/Portfolio/static/media/cv-en.2ce053070ca50d220e5f.pdf",
+    "static/media/cv.pdf": "/Portfolio/static/media/cv.c5ea99e967be33bb1e7e.pdf",
+    "static/media/cv-en.pdf": "/Portfolio/static/media/cv-en.0c33843f6162ebd0c80f.pdf",
     "static/media/pkollector_logo.png": "/Portfolio/static/media/pkollector_logo.0aebbb46d0ea5e377ecb.png",
     "static/media/galah_project.png": "/Portfolio/static/media/galah_project.dea15fdf3569905c315a.png",
     "static/media/binary_fraction.png": "/Portfolio/static/media/binary_fraction.98c1e509c37fa6f2e9b9.png",
@@ -32,11 +32,11 @@
     "static/media/flag-uk.svg": "/Portfolio/static/media/flag-uk.5c316e36161bd26ec22b.svg",
     "static/media/flag-es.svg": "/Portfolio/static/media/flag-es.71d33a71f32d6f0a7c31.svg",
     "main.f0e9dc4f.css.map": "/Portfolio/static/css/main.f0e9dc4f.css.map",
-    "main.6dd7fca0.js.map": "/Portfolio/static/js/main.6dd7fca0.js.map",
+    "main.0bf74f7e.js.map": "/Portfolio/static/js/main.0bf74f7e.js.map",
     "453.ace21015.chunk.js.map": "/Portfolio/static/js/453.ace21015.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f0e9dc4f.css",
-    "static/js/main.6dd7fca0.js"
+    "static/js/main.0bf74f7e.js"
   ]
 }
