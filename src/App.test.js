@@ -1,5 +1,5 @@
 import React from "react";
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import App from "./App";
 
 jest.mock("./components/Particle", () => () => null);
@@ -29,4 +29,28 @@ test("starts in Spanish and switches the page to English", () => {
   expect(
     screen.getByRole("heading", { name: /Find me on/i })
   ).toBeInTheDocument();
+});
+
+test("shows the thesis first on the projects page in both languages", () => {
+  render(<App />);
+  fireEvent.click(screen.getByRole("link", { name: "Proyectos" }));
+
+  const heading = screen.getByRole("heading", { name: "Mis Trabajos" });
+  const projects = within(heading.closest(".project-section"));
+  const firstRepo = () => projects.getAllByRole("button", { name: "GitHub" })[0];
+  const thesisRepo = "https://github.com/pablo-dz/muse-agn-mergers";
+
+  expect(firstRepo()).toHaveAttribute("href", thesisRepo);
+  expect(screen.getByText(/mi tesis de licenciatura/)).toBeInTheDocument();
+  expect(screen.getByRole("button", { name: "Tesis (PDF)" })).toHaveAttribute(
+    "href",
+    "https://raw.githubusercontent.com/pablo-dz/muse-agn-mergers/main/report/thesis.pdf"
+  );
+
+  fireEvent.click(
+    screen.getByRole("button", { name: "Switch language to English" })
+  );
+  expect(firstRepo()).toHaveAttribute("href", thesisRepo);
+  expect(screen.getByText(/my undergraduate thesis/)).toBeInTheDocument();
+  expect(screen.getByRole("button", { name: "Thesis (PDF)" })).toBeInTheDocument();
 });

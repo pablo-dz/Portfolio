@@ -1,6 +1,7 @@
 import React from "react";
 import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
+import { AiOutlineFilePdf } from "react-icons/ai";
 import { CgWebsite } from "react-icons/cg";
 import { BsGithub } from "react-icons/bs";
 import { useLanguage } from "../../contexts/LanguageContext";
@@ -10,7 +11,7 @@ function ProjectCards(props) {
 
   return (
     <Card className="project-card-view">
-      <Card.Img variant="top" src={props.imgPath} alt="card-img" />
+      <Card.Img variant="top" src={props.imgPath} alt="" />
       <Card.Body className="project-card-body">
         <Card.Title className="project-card-title">{props.title}</Card.Title>
         <Card.Text className="project-card-description">
@@ -20,10 +21,17 @@ function ProjectCards(props) {
           <BsGithub /> &nbsp;
           {props.isBlog ? "Blog" : "GitHub"}
         </Button>
-        {"\n"}
-        {"\n"}
-
-        {/* If the component contains Demo link and if it's not a Blog then, it will render the below component  */}
+        {props.pdfLink && (
+          <Button
+            variant="primary"
+            href={props.pdfLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ms-2"
+          >
+            <AiOutlineFilePdf /> {isEnglish ? "Thesis (PDF)" : "Tesis (PDF)"}
+          </Button>
+        )}
 
         {!props.isBlog && props.demoLink && (
           <Button

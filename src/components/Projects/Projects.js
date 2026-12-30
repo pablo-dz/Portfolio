@@ -12,7 +12,7 @@ import Particle from "../Particle";
 // import suicide from "../../Assets/Projects/suicide.png";
 // import bitsOfCode from "../../Assets/Projects/blog.png";
 
-// Imagen del proyecto GALAH
+import muse from "../../Assets/Projects/muse-agn-mergers.png";
 import galah from "../../Assets/Projects/galah_project.png";
 import globular_cluster from "../../Assets/Projects/binary_fraction.png";
 import pkollector from "../../Assets/Projects/pkollector_logo.png";
@@ -40,6 +40,24 @@ function Projects() {
         </p>
 
         <Row style={{ justifyContent: "flex-start", paddingBottom: "10px" }}>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={muse}
+              title={
+                isEnglish
+                  ? "Active galactic nuclei in merging galaxies"
+                  : "Núcleos activos en fusiones de galaxias"
+              }
+              description={
+                isEnglish
+                  ? "When two galaxies merge, does the growth of their central black holes coincide with higher rates of star formation? For my undergraduate thesis, I studied 14 galaxy mergers using VLT/MUSE integral-field spectroscopy and BPT diagnostic diagrams. I identified five dual AGN candidates across different merger stages. The results suggest that both black holes can grow at the same time even when their host galaxies are forming very few stars."
+                  : "Cuando dos galaxias se fusionan, ¿coincide el crecimiento de sus agujeros negros con una mayor tasa de formación estelar? En mi tesis de licenciatura estudié 14 fusiones mediante espectroscopía de campo integral con VLT/MUSE y diagramas de diagnóstico BPT. Identifiqué cinco candidatos a AGN duales en distintas etapas de fusión. Los resultados sugieren que ambos agujeros negros pueden crecer a la vez incluso cuando sus galaxias forman muy pocas estrellas."
+              }
+              ghLink="https://github.com/pablo-dz/muse-agn-mergers"
+              pdfLink="https://raw.githubusercontent.com/pablo-dz/muse-agn-mergers/main/report/thesis.pdf"
+            />
+          </Col>
+
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={galah}
