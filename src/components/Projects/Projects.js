@@ -16,7 +16,7 @@ import muse from "../../Assets/Projects/muse-agn-mergers.png";
 import galah from "../../Assets/Projects/galah_project.png";
 import globular_cluster from "../../Assets/Projects/binary_fraction.png";
 import pkollector from "../../Assets/Projects/pkollector_logo.png";
-import finance_tracker from "../../Assets/Projects/finance_tracker_logo.png";
+import finance_tracker from "../../Assets/Projects/finance_tracker.jpeg";
 import { useLanguage } from "../../contexts/LanguageContext";
 
 function Projects() {
